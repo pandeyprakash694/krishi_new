@@ -46,3 +46,6 @@ app.*.map.json
 
 
 **/onesignal.txt
+**/onesignal.txt
+.env
+.env.*
