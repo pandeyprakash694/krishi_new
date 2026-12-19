@@ -1,0 +1,150 @@
+[        ]   Value of input property 'printStackTrace' has changed for task ':firebase_core:lintVitalAnalyzeRelease'
+[        ] Android Lint: Reusing lint classloader 31.11.1_false
+[  +89 ms] > Task :flutter_plugin_android_lifecycle:lintVitalAnalyzeRelease
+[        ] Caching disabled for task ':flutter_plugin_android_lifecycle:lintVitalAnalyzeRelease' because:
+[        ]   Build cache is disabled
+[        ] Task ':flutter_plugin_android_lifecycle:lintVitalAnalyzeRelease' is not up-to-date because:
+[        ]   Value of input property 'printStackTrace' has changed for task ':flutter_plugin_android_lifecycle:lintVitalAnalyzeRelease'
+[        ] Android Lint: Reusing lint classloader 31.11.1_false
+[        ] work action resolve out (project :flutter_plugin_android_lifecycle) (Thread[#1146,Execution worker Thread 5,5,main]) started.
+[        ] work action resolve out (project :firebase_core) (Thread[#1146,Execution worker Thread 5,5,main]) started.
+[        ] work action resolve out (project :flutter_plugin_android_lifecycle) (Thread[#1146,Execution worker Thread 5,5,main]) started.
+[        ] work action resolve out (project :firebase_core) (Thread[#1146,Execution worker Thread 5,5,main]) started.
+[        ] :url_launcher_android:lintVitalAnalyzeRelease (Thread[#1146,Execution worker Thread 5,5,main]) started.
+[        ] > Task :google_mlkit_commons:lintVitalAnalyzeRelease
+[        ] Caching disabled for task ':google_mlkit_commons:lintVitalAnalyzeRelease' because:
+[        ]   Build cache is disabled
+[        ] Task ':google_mlkit_commons:lintVitalAnalyzeRelease' is not up-to-date because:
+[        ]   Value of input property 'printStackTrace' has changed for task ':google_mlkit_commons:lintVitalAnalyzeRelease'
+[        ] Android Lint: Reusing lint classloader 31.11.1_false
+[        ] > Task :google_mlkit_text_recognition:lintVitalAnalyzeRelease
+[        ] Caching disabled for task ':google_mlkit_text_recognition:lintVitalAnalyzeRelease' because:
+[        ]   Build cache is disabled
+[        ] Task ':google_mlkit_text_recognition:lintVitalAnalyzeRelease' is not up-to-date because:
+[        ]   Value of input property 'printStackTrace' has changed for task ':google_mlkit_text_recognition:lintVitalAnalyzeRelease'
+[        ] Android Lint: Reusing lint classloader 31.11.1_false
+[ +115 ms] > Task :firebase_storage:lintVitalAnalyzeRelease
+[        ] Caching disabled for task ':firebase_storage:lintVitalAnalyzeRelease' because:
+[   +1 ms]   Build cache is disabled
+[        ] Task ':firebase_storage:lintVitalAnalyzeRelease' is not up-to-date because:
+[        ]   Value of input property 'printStackTrace' has changed for task ':firebase_storage:lintVitalAnalyzeRelease'
+[        ] Android Lint: Reusing lint classloader 31.11.1_false
+[        ] work action resolve out (project :google_mlkit_commons) (Thread[#1153,Execution worker Thread 12,5,main]) started.
+[        ] work action resolve out (project :google_mlkit_text_recognition) (Thread[#1153,Execution worker Thread 12,5,main]) started.
+[        ] work action resolve out (project :firebase_storage) (Thread[#1153,Execution worker Thread 12,5,main]) started.
+[        ] work action resolve out (project :google_mlkit_text_recognition) (Thread[#1153,Execution worker Thread 12,5,main]) started.
+[        ] work action resolve out (project :google_mlkit_commons) (Thread[#1153,Execution worker Thread 12,5,main]) started.
+[        ] work action resolve out (project :firebase_storage) (Thread[#1153,Execution worker Thread 12,5,main]) started.
+[        ] > Task :app:minifyReleaseWithR8
+[        ] Caching disabled for task ':app:minifyReleaseWithR8' because:
+[        ]   Build cache is disabled
+[        ] Task ':app:minifyReleaseWithR8' is not up-to-date because:
+[        ]   Task has failed previously.
+[        ] R8 is a new Android code shrinker. If you experience any issues, please file a bug at
+[        ] https://issuetracker.google.com, using 'Shrinker (R8)' as component name.
+[        ] Current version is: 8.11.18.
+[        ] file or directory 'D:\Flutter\final\build\app\intermediates\generated_proguard_file\release\mergeReleaseGeneratedProguardFiles\proguard.txt', not found
+[ +176 ms] > Task :path_provider_android:lintVitalAnalyzeRelease
+[        ] Caching disabled for task ':path_provider_android:lintVitalAnalyzeRelease' because:
+[        ]   Build cache is disabled
+[        ] Task ':path_provider_android:lintVitalAnalyzeRelease' is not up-to-date because:
+[        ]   Value of input property 'printStackTrace' has changed for task ':path_provider_android:lintVitalAnalyzeRelease'
+[        ] Android Lint: Reusing lint classloader 31.11.1_false
+[        ] work action resolve out (project :path_provider_android) (Thread[#1143,Execution worker Thread 2,5,main]) started.
+[        ] work action resolve out (project :path_provider_android) (Thread[#1143,Execution worker Thread 2,5,main]) started.
+[ +403 ms] > Task :image_picker_android:lintVitalAnalyzeRelease
+[        ] Caching disabled for task ':image_picker_android:lintVitalAnalyzeRelease' because:
+[        ]   Build cache is disabled
+[        ] Task ':image_picker_android:lintVitalAnalyzeRelease' is not up-to-date because:
+[        ]   Value of input property 'printStackTrace' has changed for task ':image_picker_android:lintVitalAnalyzeRelease'
+[        ] Android Lint: Reusing lint classloader 31.11.1_false
+[        ] work action resolve out (project :image_picker_android) (Thread[#1147,Execution worker Thread 6,5,main]) started.
+[        ] work action resolve out (project :image_picker_android) (Thread[#1147,Execution worker Thread 6,5,main]) started.
+[        ] > Task :audioplayers_android:lintVitalAnalyzeRelease
+[        ] Caching disabled for task ':audioplayers_android:lintVitalAnalyzeRelease' because:
+[        ]   Build cache is disabled
+[        ] Task ':audioplayers_android:lintVitalAnalyzeRelease' is not up-to-date because:
+[        ]   Value of input property 'printStackTrace' has changed for task ':audioplayers_android:lintVitalAnalyzeRelease'
+[        ] Android Lint: Reusing lint classloader 31.11.1_true
+[ +106 ms] > Task :onesignal_flutter:lintVitalAnalyzeRelease
+[        ] Caching disabled for task ':onesignal_flutter:lintVitalAnalyzeRelease' because:
+[        ]   Build cache is disabled
+[        ] Task ':onesignal_flutter:lintVitalAnalyzeRelease' is not up-to-date because:
+[        ]   Value of input property 'printStackTrace' has changed for task ':onesignal_flutter:lintVitalAnalyzeRelease'
+[        ] Android Lint: Reusing lint classloader 31.11.1_false
+[        ] work action resolve out (project :onesignal_flutter) (Thread[#1156,Execution worker Thread 15,5,main]) started.
+[        ] work action resolve out (project :onesignal_flutter) (Thread[#1156,Execution worker Thread 15,5,main]) started.
+[        ] > Task :permission_handler_android:lintVitalAnalyzeRelease
+[        ] Caching disabled for task ':permission_handler_android:lintVitalAnalyzeRelease' because:
+[        ]   Build cache is disabled
+[        ] Task ':permission_handler_android:lintVitalAnalyzeRelease' is not up-to-date because:
+[        ]   Value of input property 'printStackTrace' has changed for task ':permission_handler_android:lintVitalAnalyzeRelease'
+[   +1 ms] Android Lint: Reusing lint classloader 31.11.1_false
+[        ] work action resolve out (project :permission_handler_android) (Thread[#1154,Execution worker Thread 13,5,main]) started.
+[        ] work action resolve out (project :permission_handler_android) (Thread[#1154,Execution worker Thread 13,5,main]) started.
+[        ] > Task :cloud_firestore:lintVitalAnalyzeRelease
+[        ] Caching disabled for task ':cloud_firestore:lintVitalAnalyzeRelease' because:
+[        ]   Build cache is disabled
+[        ] Task ':cloud_firestore:lintVitalAnalyzeRelease' is not up-to-date because:
+[        ]   Value of input property 'printStackTrace' has changed for task ':cloud_firestore:lintVitalAnalyzeRelease'
+[        ] Android Lint: Reusing lint classloader 31.11.1_false
+[ +181 ms] > Task :url_launcher_android:lintVitalAnalyzeRelease
+[        ] Caching disabled for task ':url_launcher_android:lintVitalAnalyzeRelease' because:
+[        ]   Build cache is disabled
+[        ] Task ':url_launcher_android:lintVitalAnalyzeRelease' is not up-to-date because:
+[        ]   Value of input property 'printStackTrace' has changed for task ':url_launcher_android:lintVitalAnalyzeRelease'
+[        ] Android Lint: Reusing lint classloader 31.11.1_false
+[        ] work action resolve out (project :url_launcher_android) (Thread[#1146,Execution worker Thread 5,5,main]) started.
+[        ] work action resolve out (project :url_launcher_android) (Thread[#1146,Execution worker Thread 5,5,main]) started.
+[        ] work action resolve out (project :cloud_firestore) (Thread[#1142,Execution worker,5,main]) started.
+[        ] work action resolve out (project :cloud_firestore) (Thread[#1142,Execution worker,5,main]) started.
+[        ] > Task :firebase_auth:lintVitalAnalyzeRelease
+[        ] Caching disabled for task ':firebase_auth:lintVitalAnalyzeRelease' because:
+[        ]   Build cache is disabled
+[        ] Task ':firebase_auth:lintVitalAnalyzeRelease' is not up-to-date because:
+[        ]   Value of input property 'printStackTrace' has changed for task ':firebase_auth:lintVitalAnalyzeRelease'
+[        ] Android Lint: Reusing lint classloader 31.11.1_false
+[ +104 ms] work action resolve out (project :firebase_auth) (Thread[#1148,Execution worker Thread 7,5,main]) started.
+[        ] work action resolve out (project :firebase_auth) (Thread[#1145,Execution worker Thread 4,5,main]) started.
+[+2203 ms] work action resolve out (project :audioplayers_android) (Thread[#1149,Execution worker Thread 8,5,main]) started.
+[        ] work action resolve out (project :audioplayers_android) (Thread[#1149,Execution worker Thread 8,5,main]) started.
+[        ] Resolve mutations for :app:lintVitalAnalyzeRelease (Thread[#1149,Execution worker Thread 8,5,main]) started.
+[        ] :app:lintVitalAnalyzeRelease (Thread[#1149,Execution worker Thread 8,5,main]) started.
+[ +695 ms] > Task :app:lintVitalAnalyzeRelease
+[        ] Caching disabled for task ':app:lintVitalAnalyzeRelease' because:
+[        ]   Build cache is disabled
+[        ] Task ':app:lintVitalAnalyzeRelease' is not up-to-date because:
+[        ]   Value of input property 'printStackTrace' has changed for task ':app:lintVitalAnalyzeRelease'
+[        ] Android Lint: Reusing lint classloader 31.11.1_true
+[        ] Resolve mutations for :app:lintVitalReportRelease (Thread[#1149,Execution worker Thread 8,5,main]) started.
+[        ] :app:lintVitalReportRelease (Thread[#1149,Execution worker Thread 8,5,main]) started.
+[ +404 ms] > Task :app:lintVitalReportRelease
+[        ] Caching disabled for task ':app:lintVitalReportRelease' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:lintVitalReportRelease' is not up-to-date because:
+[        ]   Value of input property 'printStackTrace' has changed for task ':app:lintVitalReportRelease'
+[        ] Android Lint: Reusing lint classloader 31.11.1_true
+[        ] Resolve mutations for :app:lintVitalRelease (Thread[#1149,Execution worker Thread 8,5,main]) started.
+[        ] :app:lintVitalRelease (Thread[#1149,Execution worker Thread 8,5,main]) started.
+[        ] > Task :app:lintVitalRelease
+[        ] Caching disabled for task ':app:lintVitalRelease' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:lintVitalRelease' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[ +787 ms] > Task :app:minifyReleaseWithR8
+[        ] > Task :app:minifyReleaseWithR8 FAILED
+[ +381 ms] Android Lint: Disposing Uast application environment in lint classloaders [31.11.1_true, 31.11.1_false]
+[        ] Build 6c36e1c3-e3b5-4763-815c-89cfd73d407d is closed
+[        ] [Incubating] Problems report is available at: file:///D:/Flutter/final/build/reports/problems/problems-report.html
+[        ] Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+[        ] You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+[        ] For more on this, please refer to https://docs.gradle.org/8.14/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+[        ] 526 actionable tasks: 28 executed, 498 up-to-date
+[        ] Watched directory hierarchies: [D:\Flutter\flutter\packages\flutter_tools\gradle, D:\Flutter\final\android]
+[  +45 ms] Running Gradle task 'bundleRelease'... (completed in 14.2s)
+[   +1 ms] "flutter appbundle" took 14,997ms.
+[        ] Running 1 shutdown hook
+[   +1 ms] Shutdown hooks complete
+[        ] exiting with code 1

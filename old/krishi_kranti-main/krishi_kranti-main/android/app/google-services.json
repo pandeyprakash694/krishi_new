@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "171486599456",
+    "project_id": "krishi-kranti-33069",
+    "storage_bucket": "krishi-kranti-33069.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:171486599456:android:213776e914fb61c1851f45",
+        "android_client_info": {
+          "package_name": "com.krishikranti.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4gKc1-twJIVnizz40XropL0Gxl-N8uRI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

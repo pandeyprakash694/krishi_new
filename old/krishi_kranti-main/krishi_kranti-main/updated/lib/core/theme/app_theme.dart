@@ -1,0 +1,204 @@
+import 'package:flutter/material.dart';
+
+class AppTheme {
+  // ─── Brand Colors ───────────────────────────────────────────────────────────
+  static const Color primary    = Color(0xFF9B111E); // Crimson
+  static const Color primaryDark = Color(0xFF6B0D15);
+  static const Color primaryLight = Color(0xFFD32F2F);
+  static const Color accent     = Color(0xFF388E3C); // Agri Green
+  static const Color background = Color(0xFFF5F5F5);
+  static const Color surface    = Colors.white;
+  static const Color textDark   = Color(0xFF212121);
+  static const Color textMuted  = Color(0xFF757575);
+  static const Color divider    = Color(0xFFE0E0E0);
+
+  // ─── Status Colors ──────────────────────────────────────────────────────────
+  static const Color statusPending    = Color(0xFFFF8F00);
+  static const Color statusApproved   = Color(0xFF1976D2);
+  static const Color statusInProgress = Color(0xFF388E3C);
+  static const Color statusCompleted  = Color(0xFF616161);
+  static const Color statusRejected   = Color(0xFFC62828);
+
+  static Color statusColor(String status) {
+    switch (status.toLowerCase()) {
+      case 'pending':     return statusPending;
+      case 'approved':    return statusApproved;
+      case 'in_progress': return statusInProgress;
+      case 'completed':   return statusCompleted;
+      default:            return statusRejected;
+    }
+  }
+
+  static String statusLabel(String status) {
+    switch (status.toLowerCase()) {
+      case 'pending':     return 'Pending';
+      case 'approved':    return 'Approved';
+      case 'in_progress': return 'In Progress';
+      case 'completed':   return 'Completed';
+      default:            return status;
+    }
+  }
+
+  // ─── Theme Data ─────────────────────────────────────────────────────────────
+  static ThemeData get light => ThemeData(
+    useMaterial3: false,
+    primaryColor: primary,
+    scaffoldBackgroundColor: background,
+    colorScheme: const ColorScheme.light(
+      primary: primary,
+      secondary: accent,
+      surface: surface,
+      background: background,
+    ),
+    appBarTheme: const AppBarTheme(
+      backgroundColor: primary,
+      foregroundColor: Colors.white,
+      centerTitle: true,
+      elevation: 0,
+      titleTextStyle: TextStyle(
+        fontSize: 18,
+        fontWeight: FontWeight.w600,
+        color: Colors.white,
+        letterSpacing: 0.3,
+      ),
+      iconTheme: IconThemeData(color: Colors.white),
+    ),
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      style: ElevatedButton.styleFrom(
+        backgroundColor: primary,
+        foregroundColor: Colors.white,
+        elevation: 2,
+        padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 20),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+        textStyle: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
+      ),
+    ),
+    outlinedButtonTheme: OutlinedButtonThemeData(
+      style: OutlinedButton.styleFrom(
+        foregroundColor: primary,
+        side: const BorderSide(color: primary),
+        padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 20),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+      ),
+    ),
+    textButtonTheme: TextButtonThemeData(
+      style: TextButton.styleFrom(foregroundColor: primary),
+    ),
+    inputDecorationTheme: InputDecorationTheme(
+      filled: true,
+      fillColor: Colors.white,
+      contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+      border: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(10),
+        borderSide: const BorderSide(color: Color(0xFFBDBDBD)),
+      ),
+      enabledBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(10),
+        borderSide: const BorderSide(color: Color(0xFFBDBDBD)),
+      ),
+      focusedBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(10),
+        borderSide: const BorderSide(color: primary, width: 2),
+      ),
+      errorBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(10),
+        borderSide: const BorderSide(color: Colors.red),
+      ),
+      labelStyle: const TextStyle(color: textMuted),
+      prefixIconColor: primary,
+    ),
+    cardTheme: CardTheme(
+      elevation: 2,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+      color: Colors.white,
+      margin: const EdgeInsets.only(bottom: 12),
+    ),
+    bottomNavigationBarTheme: const BottomNavigationBarThemeData(
+      selectedItemColor: primary,
+      unselectedItemColor: textMuted,
+      backgroundColor: Colors.white,
+      elevation: 8,
+      type: BottomNavigationBarType.fixed,
+      selectedLabelStyle: TextStyle(fontWeight: FontWeight.w600, fontSize: 11),
+    ),
+    snackBarTheme: SnackBarThemeData(
+      behavior: SnackBarBehavior.floating,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+    ),
+    chipTheme: ChipThemeData(
+      backgroundColor: Colors.grey.shade100,
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+    ),
+    dividerTheme: const DividerThemeData(color: divider, space: 1),
+  );
+}
+
+// ─── Shared Widgets ────────────────────────────────────────────────────────────
+
+class StatusBadge extends StatelessWidget {
+  final String status;
+  const StatusBadge(this.status, {super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+      decoration: BoxDecoration(
+        color: AppTheme.statusColor(status).withOpacity(0.12),
+        borderRadius: BorderRadius.circular(20),
+        border: Border.all(color: AppTheme.statusColor(status).withOpacity(0.4)),
+      ),
+      child: Text(
+        AppTheme.statusLabel(status),
+        style: TextStyle(
+          color: AppTheme.statusColor(status),
+          fontSize: 12,
+          fontWeight: FontWeight.w600,
+        ),
+      ),
+    );
+  }
+}
+
+class SectionHeader extends StatelessWidget {
+  final String title;
+  final Widget? trailing;
+  const SectionHeader(this.title, {super.key, this.trailing});
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12, top: 4),
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        children: [
+          Text(title, style: const TextStyle(
+            fontSize: 16, fontWeight: FontWeight.w700, color: AppTheme.textDark,
+          )),
+          if (trailing != null) trailing!,
+        ],
+      ),
+    );
+  }
+}
+
+class LoadingOverlay extends StatelessWidget {
+  final bool isLoading;
+  final Widget child;
+  const LoadingOverlay({super.key, required this.isLoading, required this.child});
+
+  @override
+  Widget build(BuildContext context) {
+    return Stack(children: [
+      child,
+      if (isLoading)
+        const Positioned.fill(
+          child: ColoredBox(
+            color: Colors.black26,
+            child: Center(child: CircularProgressIndicator()),
+          ),
+        ),
+    ]);
+  }
+}

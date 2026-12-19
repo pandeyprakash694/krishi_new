@@ -1,0 +1,523 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+<head>
+<meta charset="utf-8">
+<title>System Architecture & Engineering Specification</title>
+<!--[if gte mso 9]>
+<xml>
+<w:WordDocument>
+<w:View>Print</w:View>
+<w:Zoom>100</w:Zoom>
+<w:DoNotOptimizeForBrowser/>
+</w:WordDocument>
+</xml>
+<![endif]-->
+<style>
+@page {
+    size: A4;
+    margin: 1.0in 1.0in 1.0in 1.0in;
+    mso-header-margin: 0.5in;
+    mso-footer-margin: 0.5in;
+}
+body {
+    font-family: "Calibri", "Segoe UI", Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.5;
+    color: #2D3748;
+    background-color: #FFFFFF;
+}
+h1 {
+    font-size: 22pt;
+    font-weight: bold;
+    color: #1A365D;
+    border-bottom: 2pt solid #2B6CB0;
+    padding-bottom: 6px;
+    margin-top: 24pt;
+    margin-bottom: 12pt;
+    page-break-after: avoid;
+}
+h2 {
+    font-size: 15pt;
+    font-weight: bold;
+    color: #2B6CB0;
+    margin-top: 18pt;
+    margin-bottom: 8pt;
+    border-bottom: 1px solid #E2E8F0;
+    padding-bottom: 4px;
+    page-break-after: avoid;
+}
+h3 {
+    font-size: 12pt;
+    font-weight: bold;
+    color: #2D3748;
+    margin-top: 14pt;
+    margin-bottom: 6pt;
+    page-break-after: avoid;
+}
+p {
+    margin-top: 0;
+    margin-bottom: 8pt;
+    text-align: justify;
+}
+ul, ol {
+    margin-top: 0;
+    margin-bottom: 10pt;
+    padding-left: 24px;
+}
+li {
+    margin-bottom: 4pt;
+}
+code {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 9.5pt;
+    background-color: #EDF2F7;
+    padding: 2px 5px;
+    border-radius: 3px;
+    color: #C53030;
+}
+pre {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 9pt;
+    background-color: #F7FAFC;
+    border: 1px solid #CBD5E0;
+    border-left: 4px solid #3182CE;
+    padding: 10px 14px;
+    margin-top: 6pt;
+    margin-bottom: 12pt;
+    white-space: pre-wrap;
+    word-break: break-word;
+    color: #1A202C;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 10pt;
+    margin-bottom: 14pt;
+    font-size: 10pt;
+}
+th {
+    background-color: #2B6CB0;
+    color: #FFFFFF;
+    font-weight: bold;
+    text-align: left;
+    padding: 8px 10px;
+    border: 1px solid #2B6CB0;
+}
+td {
+    padding: 8px 10px;
+    border: 1px solid #CBD5E0;
+    vertical-align: top;
+}
+tr:nth-child(even) {
+    background-color: #F7FAFC;
+}
+.callout {
+    background-color: #EBF8FF;
+    border-left: 4px solid #3182CE;
+    padding: 10px 14px;
+    margin-top: 10pt;
+    margin-bottom: 12pt;
+    border-radius: 0 4px 4px 0;
+}
+.diagram-box {
+    background-color: #0F172A;
+    color: #38BDF8;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 8.5pt;
+    line-height: 1.25;
+    padding: 14px;
+    border-radius: 6px;
+    margin: 12pt 0;
+}
+.title-page {
+    text-align: center;
+    padding: 40px 0 20px 0;
+    border-bottom: 3pt solid #1A365D;
+    margin-bottom: 30px;
+}
+.title-page h1 {
+    font-size: 26pt;
+    border-bottom: none;
+    margin-bottom: 10px;
+    color: #1A365D;
+}
+.title-page .subtitle {
+    font-size: 13pt;
+    color: #4A5568;
+    margin-bottom: 18pt;
+}
+.meta-table {
+    width: 60%;
+    margin: 0 auto;
+    border: none;
+}
+.meta-table td {
+    border: none;
+    padding: 4px 8px;
+    font-size: 9.5pt;
+}
+</style>
+</head>
+<body>
+
+<div class="title-page">
+    <h1>ENTERPRISE SYSTEM ARCHITECTURE & TECHNICAL SPECIFICATION</h1>
+    <div class="subtitle">Distributed Full-Stack Platform: Django Core & Admin, FastAPI High-Throughput Engine, PostgreSQL Database, and Flutter Mobile Applications (Android & iOS)</div>
+    <table class="meta-table">
+        <tr><td><strong>Document Version:</strong></td><td>1.0.0 (Production Release)</td></tr>
+        <tr><td><strong>Target Ecosystem:</strong></td><td>Web Portal, Android, iOS, Cloud Infrastructure</td></tr>
+        <tr><td><strong>Primary Technologies:</strong></td><td>Django, FastAPI, PostgreSQL, Redis, Flutter (Dart)</td></tr>
+        <tr><td><strong>Security Level:</strong></td><td>Enterprise Tier (OAuth2 / JWT / RBAC / Encrypted Keystore)</td></tr>
+    </table>
+</div>
+
+<div class="callout">
+    <strong>Architecture Blueprint Scope:</strong> This document outlines the technical foundation, separation of responsibilities, data flow, security model, and code-level design patterns for powering high-scale web and mobile applications using modern best practices.
+</div>
+
+<h1>1. High-Level Architecture & Component Interaction</h1>
+
+<p>The system follows a multi-tier decoupled architecture separating high-speed API consumption (Flutter mobile clients), administrative and back-office management (Django Web), and relational data persistence (PostgreSQL):</p>
+
+<div class="diagram-box">
++-------------------------------------------------------------------------------+
+|                                 CLIENT TIER                                   |
+|                                                                               |
+|   +------------------------------------+   +------------------------------+   |
+|   |   Flutter Mobile App (Android/iOS) |   |    Web Admin & Staff Portal  |   |
+|   |   - Clean Architecture + BLoC      |   |    - Django Templates / SPA  |   |
+|   |   - Offline-First Cache (Isar/SQL) |   |    - Role-Based Access Ctrl  |   |
+|   +-----------------+------------------+   +--------------+---------------+   |
++---------------------|-------------------------------------|-------------------+
+                      | HTTPS / WSS (REST & Realtime)       | HTTPS
+                      v                                     v
++-------------------------------------------------------------------------------+
+|                        REVERSE PROXY & GATEWAY (Nginx)                        |
+|        TLS 1.3 / Rate Limiting / Static Caching / Compression (Gzip/Brotli)    |
++---------------------+-------------------------------------+-------------------+
+                      | Routing: /api/v1/*                  | Routing: /admin/*
+                      v                                     v
++---------------------------------------+   +-----------------------------------+
+|      FastAPI High-Speed Engine        |   |       Django Enterprise Core      |
+|  - Asynchronous REST & WebSockets     |   |   - Relational Schema Migrations  |
+|  - Strict Pydantic v2 validation      |   |   - Admin Dashboard & Audit Logs  |
+|  - Mobile Auth & High-TPS endpoints   |   |   - Back-Office Business Logic    |
+|  - Auto-generated OpenAPI / Swagger   |   |   - Celery Task Scheduling        |
++---------------------+-----------------+   +-----------------+-----------------+
+                      |                                       |
+                      +-------------------+-------------------+
+                                          |
+                      +-------------------+-------------------+
+                      |                                       |
+                      v                                       v
++---------------------------------------+   +-----------------------------------+
+|       PostgreSQL 16 Database          |   |       Redis In-Memory Engine      |
+|  - PgBouncer Connection Pooling       |   |   - Celery Message Broker         |
+|  - UUIDv7 / Relational Integrity      |   |   - JWT Revocation Blacklist      |
+|  - ACID Compliant Transactions        |   |   - Cache & Realtime Pub/Sub      |
++---------------------------------------+   +-----------------------------------+
+</div>
+
+<h2>Technology Selection Rationale</h2>
+<table>
+    <tr>
+        <th style="width: 25%;">Component</th>
+        <th style="width: 35%;">Technology</th>
+        <th style="width: 40%;">Core Advantage</th>
+    </tr>
+    <tr>
+        <td><strong>Mobile Tier</strong></td>
+        <td>Flutter (Android & iOS)</td>
+        <td>Single codebase, 60/120 FPS native Skia/Impeller rendering, complete UI consistency across devices.</td>
+    </tr>
+    <tr>
+        <td><strong>API Engine</strong></td>
+        <td>FastAPI (Python 3.11+)</td>
+        <td>Asynchronous ASGI event loop, microsecond serialization overhead, native OpenAPI generation, automatic Pydantic validation.</td>
+    </tr>
+    <tr>
+        <td><strong>Web & Back-Office</strong></td>
+        <td>Django (Core & Admin)</td>
+        <td>Zero-boilerplate admin panel, battle-tested schema migration framework, out-of-the-box user & permission security models.</td>
+    </tr>
+    <tr>
+        <td><strong>Database</strong></td>
+        <td>PostgreSQL 16</td>
+        <td>Unmatched ACID durability, JSONB semi-structured capability, robust indexing, and connection scalability.</td>
+    </tr>
+    <tr>
+        <td><strong>Caching & Queue</strong></td>
+        <td>Redis & Celery</td>
+        <td>Sub-millisecond token blacklisting, session caching, and non-blocking asynchronous task execution.</td>
+    </tr>
+</table>
+
+<h1>2. Backend Synergy: Django & FastAPI Integration</h1>
+
+<p>The system unifies the strengths of Django and FastAPI into a cohesive ecosystem. Two production-proven integration topologies are supported:</p>
+
+<h3>Topology A: Unified Single-Process ASGI Mounting (Monolith-Simplicity)</h3>
+<p>In this design, Django and FastAPI live in the same codebase. Django handles database models and migrations, while FastAPI is mounted as the primary ASGI application handling mobile routes.</p>
+
+<pre>
+# backend/core/asgi.py
+import os
+from django.core.asgi import get_asgi_application
+from fastapi import FastAPI
+from fastapi.middleware.wsgi import WSGIMiddleware
+from api.v1.routers import auth_router, appointment_router
+
+os.environ.setdefault("DJANGO_SETTINGS_MODULE", "core.settings.production")
+django_app = get_asgi_application()
+
+# Primary FastAPI App
+app = FastAPI(
+    title="Krishi Kranti Core API",
+    version="1.0.0",
+    docs_url="/api/docs",
+    redoc_url="/api/redoc"
+)
+
+# Include high-speed mobile routers
+app.include_router(auth_router.router, prefix="/api/v1")
+app.include_router(appointment_router.router, prefix="/api/v1")
+
+# Mount Django admin under /admin
+app.mount("/admin", WSGIMiddleware(django_app))
+</pre>
+
+<h3>Topology B: Shared-Database Microservices (High-Scale Decoupled)</h3>
+<p>For high-traffic systems, run two isolated containerized services:</p>
+<ul>
+    <li><strong>Service 1 (Django Web & Worker)</strong>: Manages migrations, static portal, staff admin, and background workers.</li>
+    <li><strong>Service 2 (FastAPI Engine)</strong>: Connects asynchronously via <code>asyncpg</code> and <code>SQLAlchemy 2.0</code> directly to the shared PostgreSQL schema.</li>
+</ul>
+
+<h1>3. Database Architecture: PostgreSQL Standards</h1>
+
+<p>All database entities are strictly typed, normalized, and protected with constraints:</p>
+
+<h3>3.1 Base Entity Pattern</h3>
+<p>All domain tables inherit from an abstract base entity to provide universal auditing and soft-deletion capability:</p>
+<pre>
+CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
+
+CREATE TABLE base_entity (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    is_active BOOLEAN NOT NULL DEFAULT TRUE,
+    is_deleted BOOLEAN NOT NULL DEFAULT FALSE
+);
+
+-- Example Domain Table: Appointments
+CREATE TABLE appointments (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    farmer_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    doctor_id UUID NOT NULL REFERENCES users(id) ON DELETE RESTRICT,
+    scheduled_time TIMESTAMPTZ NOT NULL,
+    status VARCHAR(30) NOT NULL DEFAULT 'PENDING',
+    symptoms_description TEXT,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    is_deleted BOOLEAN NOT NULL DEFAULT FALSE
+);
+
+-- High-performance partial indexing for active queries
+CREATE INDEX idx_appointments_active_lookup 
+ON appointments(farmer_id, doctor_id, scheduled_time) 
+WHERE is_deleted = FALSE;
+</pre>
+
+<h1>4. Authentication & Security Architecture</h1>
+
+<h3>4.1 Dual JWT Flow with Refresh Token Rotation (RTR)</h3>
+<ul>
+    <li><strong>Access Token</strong>: Short-lived (15 minutes), signed with asymmetric RSA-256 (RS256) or HMAC-SHA256. Sent in <code>Authorization: Bearer &lt;token&gt;</code> headers.</li>
+    <li><strong>Refresh Token</strong>: Long-lived (30 days), cryptographically random string stored hashed in Redis. Rotated upon every refresh.</li>
+    <li><strong>Replay Detection</strong>: If an already-used refresh token is presented, the entire token family is immediately invalidated, securing the user against token hijacking.</li>
+</ul>
+
+<div class="callout">
+    <strong>Mobile Storage Rule:</strong> Access and refresh tokens must <em>never</em> be stored in plain text or <code>SharedPreferences</code> / <code>UserDefaults</code>. Use <strong>Android Keystore</strong> and <strong>iOS Keychain</strong> via <code>flutter_secure_storage</code>.
+</div>
+
+<h1>5. Flutter Mobile Architecture (Android & iOS)</h1>
+
+<p>The Flutter application is structured according to <strong>Clean Architecture</strong> principles to decouple UI presentation, domain business rules, and external network/database sources.</p>
+
+<h3>5.1 Architectural Layering</h3>
+<ol>
+    <li><strong>Presentation Layer</strong>: Flutter Widgets, Screens, and State Management (BLoC / Cubit). Listens to state changes and dispatches user events.</li>
+    <li><strong>Domain Layer</strong>: Pure Dart entities, use cases, and abstract repository contracts. Contains zero Flutter framework dependencies.</li>
+    <li><strong>Data Layer</strong>: Concrete repository implementations, API data sources (Dio), and local caching engines (Isar / Hive / Drift).</li>
+</ol>
+
+<h3>5.2 Resilient API Client with Transparent Token Refresh</h3>
+<pre>
+// lib/core/network/dio_client.dart
+import 'package:dio/dio.dart';
+import 'package:flutter_secure_storage/flutter_secure_storage.dart';
+
+class ApiClient {
+  late final Dio dio;
+  final FlutterSecureStorage secureStorage = const FlutterSecureStorage();
+
+  ApiClient({required String baseUrl}) {
+    dio = Dio(BaseOptions(
+      baseUrl: baseUrl,
+      connectTimeout: const Duration(seconds: 15),
+      receiveTimeout: const Duration(seconds: 15),
+      headers: {'Accept': 'application/json'},
+    ));
+
+    dio.interceptors.add(
+      QueuedInterceptorsWrapper(
+        onRequest: (options, handler) async {
+          final token = await secureStorage.read(key: 'jwt_access');
+          if (token != null) {
+            options.headers['Authorization'] = 'Bearer $token';
+          }
+          return handler.next(options);
+        },
+        onError: (DioException error, handler) async {
+          if (error.response?.statusCode == 401) {
+            final refreshed = await _performTokenRefresh();
+            if (refreshed) {
+              // Re-fetch original request seamlessly
+              final retryResponse = await dio.fetch(error.requestOptions);
+              return handler.resolve(retryResponse);
+            }
+          }
+          return handler.next(error);
+        },
+      ),
+    );
+  }
+
+  Future&lt;bool&gt; _performTokenRefresh() async {
+    final refresh = await secureStorage.read(key: 'jwt_refresh');
+    if (refresh == null) return false;
+    try {
+      final res = await Dio().post(
+        '${dio.options.baseUrl}/auth/refresh',
+        data: {'refresh_token': refresh},
+      );
+      if (res.statusCode == 200) {
+        await secureStorage.write(key: 'jwt_access', value: res.data['access_token']);
+        await secureStorage.write(key: 'jwt_refresh', value: res.data['refresh_token']);
+        return true;
+      }
+    } catch (_) {
+      await secureStorage.deleteAll(); // Force logout
+    }
+    return false;
+  }
+}
+</pre>
+
+<h1>6. Production Infrastructure & Deployment</h1>
+
+<h3>Docker Compose Orchestration (<code>docker-compose.prod.yml</code>)</h3>
+<pre>
+version: '3.9'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: always
+    environment:
+      POSTGRES_DB: krishi_prod
+      POSTGRES_USER: krishi_admin
+      POSTGRES_PASSWORD_FILE: /run/secrets/pg_password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - internal_mesh
+
+  redis:
+    image: redis:7-alpine
+    restart: always
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis_data:/data
+    networks:
+      - internal_mesh
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    restart: always
+    command: uvicorn core.asgi:app --host 0.0.0.0 --port 8000 --workers 4
+    environment:
+      - DATABASE_URL=postgresql://krishi_admin:...@postgres:5432/krishi_prod
+      - REDIS_URL=redis://redis:6379/0
+    depends_on:
+      - postgres
+      - redis
+    networks:
+      - internal_mesh
+
+  nginx:
+    image: nginx:alpine
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/conf.d:/etc/nginx/conf.d
+      - /etc/letsencrypt:/etc/letsencrypt:ro
+    depends_on:
+      - backend
+    networks:
+      - internal_mesh
+
+networks:
+  internal_mesh:
+    driver: bridge
+
+volumes:
+  postgres_data:
+  redis_data:
+</pre>
+
+<h1>7. Engineering Roadmap & Implementation Milestones</h1>
+<table>
+    <tr>
+        <th>Phase</th>
+        <th>Deliverable</th>
+        <th>Key Milestones</th>
+    </tr>
+    <tr>
+        <td><strong>Phase 1: Foundation</strong></td>
+        <td>Database & Django Setup</td>
+        <td>PostgreSQL schema design, Django Custom User model, PgBouncer, Role-Based Access Control.</td>
+    </tr>
+    <tr>
+        <td><strong>Phase 2: High-Speed API</strong></td>
+        <td>FastAPI Integration</td>
+        <td>Mounting FastAPI into ASGI pipeline, Pydantic v2 schemas, JWT authentication with token rotation.</td>
+    </tr>
+    <tr>
+        <td><strong>Phase 3: Mobile Core</strong></td>
+        <td>Flutter Clean Architecture</td>
+        <td>Dio client with auto-refresh interceptors, secure storage, authentication state cubits.</td>
+    </tr>
+    <tr>
+        <td><strong>Phase 4: Offline & Sync</strong></td>
+        <td>Resilience Layer</td>
+        <td>Local caching with SQLite/Isar, offline sync queue, background connectivity re-sync.</td>
+    </tr>
+    <tr>
+        <td><strong>Phase 5: Release & CI/CD</strong></td>
+        <td>Automated Pipelines</td>
+        <td>Docker Compose production deployment, Android App Bundle (.aab) sign & build, iOS IPA release.</td>
+    </tr>
+</table>
+
+<p style="text-align: center; color: #718096; font-size: 9pt; margin-top: 30pt; border-top: 1px solid #E2E8F0; padding-top: 10pt;">
+    &copy; Enterprise System Architecture Specification &bull; Generated for Krishi Kranti Platform &bull; Confidential
+</p>
+
+</body>
+</html>

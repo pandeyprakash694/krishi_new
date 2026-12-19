@@ -1,0 +1,402 @@
+﻿Resolving dependencies...
+Downloading packages...
+  _flutterfire_internals 1.3.59 (1.3.68 available)
+  async 2.13.0 (2.13.1 available)
+  characters 1.4.0 (1.4.1 available)
+  cloud_firestore 5.6.12 (6.2.0 available)
+  cloud_firestore_platform_interface 6.6.12 (7.1.0 available)
+  cloud_firestore_web 4.4.12 (5.2.0 available)
+  cupertino_icons 1.0.8 (1.0.9 available)
+  firebase_auth 5.7.0 (6.3.0 available)
+  firebase_auth_platform_interface 7.7.3 (8.1.8 available)
+  firebase_auth_web 5.15.3 (6.1.4 available)
+  firebase_core 3.15.2 (4.6.0 available)
+  firebase_core_platform_interface 6.0.2 (6.0.3 available)
+  firebase_core_web 2.24.1 (3.5.1 available)
+  firebase_storage 12.4.10 (13.2.0 available)
+  firebase_storage_platform_interface 5.2.10 (5.2.19 available)
+  firebase_storage_web 3.10.17 (3.11.4 available)
+  flutter_plugin_android_lifecycle 2.0.33 (2.0.34 available)
+  flutter_sound_platform_interface 9.30.0 (10.3.8 available)
+  flutter_sound_web 9.30.0 (10.3.8 available)
+  google_fonts 6.3.3 (8.0.2 available)
+  image_picker_android 0.8.13+14 (0.8.13+15 available)
+  matcher 0.12.17 (0.12.19 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.17.0 (1.18.2 available)
+  onesignal_flutter 5.4.4 (5.4.6 available)
+  path_provider_android 2.2.22 (2.2.23 available)
+  permission_handler 11.4.0 (12.0.1 available)
+  permission_handler_android 12.1.0 (13.0.1 available)
+  test_api 0.7.7 (0.7.11 available)
+  url_launcher_android 6.3.28 (6.3.29 available)
+  vector_math 2.2.0 (2.3.0 available)
+Got dependencies!
+31 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing final...                                              
+
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\theme\app_theme.dart:118:65 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\theme\app_theme.dart:203:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\theme\app_theme.dart:205:47 - deprecated_member_use
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - lib\core\theme\app_theme.dart:236:11 - use_null_aware_elements
+warning - The declaration 'clearCache' isn't referenced - lib\core\widgets\cached_base64_image.dart:67:15 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_ads_tab.dart:33:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_ads_tab.dart:36:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_ads_tab.dart:63:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_ads_tab.dart:121:48 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\screens\admin\admin_ads_tab.dart:154:23 - deprecated_member_use
+   info - Constructors for public widgets should have a named 'key' parameter - lib\screens\admin\admin_ads_tab.dart:287:9 - use_key_in_widget_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_ads_tab.dart:423:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_ads_tab.dart:426:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_ads_tab.dart:442:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_ads_tab.dart:448:42 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\admin\admin_ads_tab.dart:496:17 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\screens\admin\admin_ads_tab.dart:521:19 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\admin\admin_home_screen.dart:555:51 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\admin\admin_home_screen.dart:556:58 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\admin\admin_home_screen.dart:563:58 - use_build_context_synchronously
+warning - The value of the local variable 'totalAppts' isn't used - lib\screens\admin\admin_home_screen.dart:681:19 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_home_screen.dart:1056:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_home_screen.dart:1058:81 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\admin\admin_home_screen.dart:1408:38 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_products_tab.dart:86:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_products_tab.dart:173:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_products_tab.dart:483:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_products_tab.dart:486:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_products_tab.dart:503:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\admin\admin_products_tab.dart:509:42 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\admin\admin_products_tab.dart:533:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\admin\admin_products_tab.dart:582:21 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\screens\admin\admin_products_tab.dart:619:19 - deprecated_member_use
+warning - Unused import: 'package:krishi_kranti/services/auth_service.dart' - lib\screens\auth\complete_profile_screen.dart:7:8 - unused_import
+   info - The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\screens\auth\login_screen.dart:2:8 - unnecessary_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\auth\login_screen.dart:67:43 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\screens\auth\login_screen.dart:185:52 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\auth\register_screen.dart:114:52 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\screens\chat\chat_screen.dart:194:33 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\screens\chat\chat_screen.dart:194:37 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\chat\chat_screen.dart:444:35 - deprecated_member_use
+   info - Unnecessary 'const' keyword - lib\screens\customer\customer_home_screen.dart:30:7 - unnecessary_const
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer\customer_home_screen.dart:222:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer\customer_home_screen.dart:225:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer\customer_home_screen.dart:265:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer\customer_home_screen.dart:267:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer\customer_home_screen.dart:299:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer\customer_home_screen.dart:311:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer\customer_home_screen.dart:463:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer\customer_home_screen.dart:539:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer\customer_home_screen.dart:552:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer\customer_home_screen.dart:664:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer\customer_home_screen.dart:731:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer\customer_home_screen.dart:751:41 - deprecated_member_use
+warning - Unused import: 'package:krishi_kranti/widgets/dashboard_widgets.dart' - lib\screens\doctor\doctor_home_screen.dart:16:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\doctor\doctor_home_screen.dart:136:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\doctor\doctor_home_screen.dart:138:52 - deprecated_member_use
+warning - The declaration '_approvePayment' isn't referenced - lib\screens\doctor\doctor_home_screen.dart:336:16 - unused_element
+warning - The value of the local variable 'total' isn't used - lib\screens\doctor\doctor_home_screen.dart:793:15 - unused_local_variable
+warning - The value of the local variable 'isSaving' isn't used - lib\screens\doctor\doctor_home_screen.dart:1228:10 - unused_local_variable
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\doctor\doctor_home_screen.dart:1407:43 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\doctor\doctor_home_screen.dart:1418:43 - use_build_context_synchronously
+   info - Statements in an if should be enclosed in a block - lib\screens\doctor\doctor_home_screen.dart:1495:27 - curly_braces_in_flow_control_structures
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\screens\doctor\doctor_home_screen.dart:1581:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\doctor\doctor_home_screen.dart:1739:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\doctor\doctor_home_screen.dart:1771:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\doctor\doctor_home_screen.dart:1799:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\doctor\doctor_home_screen.dart:1811:39 - deprecated_member_use
+warning - Unused import: 'package:url_launcher/url_launcher.dart' - lib\screens\farmer\book_appointment_screen.dart:15:8 - unused_import
+   info - Statements in an if should be enclosed in a block - lib\screens\farmer\book_appointment_screen.dart:152:9 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\book_appointment_screen.dart:393:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\book_appointment_screen.dart:395:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\book_appointment_screen.dart:735:45 - deprecated_member_use
+warning - The declaration '_ContactButton' isn't referenced - lib\screens\farmer\book_appointment_screen.dart:774:7 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\category_doctors_screen.dart:48:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\category_doctors_screen.dart:60:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\category_doctors_screen.dart:74:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\category_doctors_screen.dart:212:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\category_doctors_screen.dart:336:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\category_doctors_screen.dart:339:48 - deprecated_member_use
+warning - The value of the field '_selectedApptId' isn't used - lib\screens\farmer\tabs\appointments_tab.dart:29:11 - unused_field
+warning - The value of the field '_isUploading' isn't used - lib\screens\farmer\tabs\appointments_tab.dart:30:8 - unused_field
+warning - The declaration '_pickReceipt' isn't referenced - lib\screens\farmer\tabs\appointments_tab.dart:129:16 - unused_element
+warning - The declaration '_uploadReceipt' isn't referenced - lib\screens\farmer\tabs\appointments_tab.dart:143:16 - unused_element
+  error - The named parameter 'doctorId' is required, but there's no corresponding argument - lib\screens\farmer\tabs\dashboard_tab.dart:149:51 - missing_required_argument
+  error - The named parameter 'doctorName' is required, but there's no corresponding argument - lib\screens\farmer\tabs\dashboard_tab.dart:149:51 - missing_required_argument
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\dashboard_tab.dart:178:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\dashboard_tab.dart:180:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\dashboard_tab.dart:186:36 - deprecated_member_use
+warning - Unused import: '../category_doctors_screen.dart' - lib\screens\farmer\tabs\doctors_list_tab.dart:8:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\doctors_list_tab.dart:303:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\doctors_list_tab.dart:306:54 - deprecated_member_use
+warning - Unused import: '../book_appointment_screen.dart' - lib\screens\farmer\tabs\home_tab.dart:10:8 - unused_import
+warning - Unused import: '../farmer_home_screen.dart' - lib\screens\farmer\tabs\home_tab.dart:11:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\home_tab.dart:121:68 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\home_tab.dart:273:145 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\home_tab.dart:321:24 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\home_tab.dart:323:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\home_tab.dart:450:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\home_tab.dart:461:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\home_tab.dart:483:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\home_tab.dart:567:42 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\screens\farmer\tabs\home_tab.dart:613:37 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\screens\farmer\tabs\home_tab.dart:613:41 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\home_tab.dart:680:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\home_tab.dart:721:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\home_tab.dart:736:47 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\screens\farmer\tabs\home_tab.dart:761:39 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\screens\farmer\tabs\home_tab.dart:761:43 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\home_tab.dart:796:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\home_tab.dart:812:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\market_tab.dart:180:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\market_tab.dart:255:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\market_tab.dart:269:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\market_tab.dart:376:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\products_tab.dart:17:37 - deprecated_member_use
+warning - The value of the field '_isSaving' isn't used - lib\screens\farmer\tabs\profile_tab.dart:27:8 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\profile_tab.dart:156:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\profile_tab.dart:169:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\farmer\tabs\profile_tab.dart:280:43 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:41:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:44:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:47:27 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:84:17 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:92:17 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:100:17 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:117:15 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:133:15 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:177:13 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:186:13 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:212:13 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:232:15 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:274:13 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:300:13 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\services\in_app_notification_service.dart:325:13 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\services\in_app_notification_service.dart:462:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\services\in_app_notification_service.dart:466:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\services\in_app_notification_service.dart:478:50 - deprecated_member_use
+warning - Unused import: 'package:firebase_auth/firebase_auth.dart' - lib\services\onesignal_service.dart:5:8 - unused_import
+   info - 'swapAnimationDuration' is deprecated and shouldn't be used. Please use [duration] instead - lib\widgets\dashboard_charts.dart:163:11 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_charts.dart:183:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_charts.dart:186:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_charts.dart:191:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:58:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:83:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:94:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:167:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:172:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:181:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:182:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:188:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:200:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:270:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:272:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:275:26 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:286:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:381:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:399:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dashboard_widgets.dart:403:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\empty_state.dart:29:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\premium_glass_widgets.dart:57:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\premium_glass_widgets.dart:59:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\premium_glass_widgets.dart:103:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\premium_glass_widgets.dart:116:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\premium_glass_widgets.dart:119:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\premium_glass_widgets.dart:126:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\premium_glass_widgets.dart:127:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\premium_glass_widgets.dart:200:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\premium_glass_widgets.dart:202:66 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\premium_glass_widgets.dart:205:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\premium_glass_widgets.dart:229:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\premium_glass_widgets.dart:457:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\premium_glass_widgets.dart:487:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\voice_player_widget.dart:83:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\voice_player_widget.dart:85:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\core\theme\app_theme.dart:203:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\core\theme\app_theme.dart:205:47 - deprecated_member_use
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - lib_old\core\theme\app_theme.dart:236:11 - use_null_aware_elements
+warning - The declaration 'clearCache' isn't referenced - lib_old\core\widgets\cached_base64_image.dart:67:15 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_ads_tab.dart:31:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_ads_tab.dart:33:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_ads_tab.dart:64:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_ads_tab.dart:125:41 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib_old\screens\admin\admin_ads_tab.dart:164:25 - deprecated_member_use
+   info - Constructors for public widgets should have a named 'key' parameter - lib_old\screens\admin\admin_ads_tab.dart:298:9 - use_key_in_widget_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_ads_tab.dart:434:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_ads_tab.dart:437:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_ads_tab.dart:454:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_ads_tab.dart:461:57 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib_old\screens\admin\admin_ads_tab.dart:521:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_home_screen.dart:359:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_home_screen.dart:361:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_home_screen.dart:371:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_home_screen.dart:394:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_home_screen.dart:396:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_home_screen.dart:402:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_home_screen.dart:433:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_home_screen.dart:435:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_products_tab.dart:110:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_products_tab.dart:202:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_products_tab.dart:537:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_products_tab.dart:540:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_products_tab.dart:557:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\admin\admin_products_tab.dart:564:57 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib_old\screens\admin\admin_products_tab.dart:588:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib_old\screens\admin\admin_products_tab.dart:643:23 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib_old\screens\admin\admin_products_tab.dart:685:21 - deprecated_member_use
+warning - Unused import: '../../services/auth_service.dart' - lib_old\screens\auth\complete_profile_screen.dart:7:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\auth\register_screen.dart:121:52 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib_old\screens\chat\chat_screen.dart:191:33 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib_old\screens\chat\chat_screen.dart:191:37 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\chat\chat_screen.dart:445:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\customer\customer_home_screen.dart:219:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\customer\customer_home_screen.dart:222:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\customer\customer_home_screen.dart:262:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\customer\customer_home_screen.dart:264:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\customer\customer_home_screen.dart:299:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\customer\customer_home_screen.dart:312:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\customer\customer_home_screen.dart:472:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\customer\customer_home_screen.dart:546:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\customer\customer_home_screen.dart:560:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\customer\customer_home_screen.dart:690:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\customer\customer_home_screen.dart:764:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\customer\customer_home_screen.dart:789:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\doctor\doctor_home_screen.dart:136:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\doctor\doctor_home_screen.dart:138:52 - deprecated_member_use
+warning - The declaration '_approvePayment' isn't referenced - lib_old\screens\doctor\doctor_home_screen.dart:336:16 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\doctor\doctor_home_screen.dart:901:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\doctor\doctor_home_screen.dart:903:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\doctor\doctor_home_screen.dart:909:36 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib_old\screens\doctor\doctor_home_screen.dart:1211:39 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib_old\screens\doctor\doctor_home_screen.dart:1211:43 - unnecessary_underscores
+warning - The value of the local variable 'isSaving' isn't used - lib_old\screens\doctor\doctor_home_screen.dart:1374:10 - unused_local_variable
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib_old\screens\doctor\doctor_home_screen.dart:1552:43 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib_old\screens\doctor\doctor_home_screen.dart:1563:43 - use_build_context_synchronously
+   info - Statements in an if should be enclosed in a block - lib_old\screens\doctor\doctor_home_screen.dart:1634:27 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib_old\screens\farmer\book_appointment_screen.dart:116:9 - curly_braces_in_flow_control_structures
+  error - The named parameter 'initialIndex' isn't defined - lib_old\screens\farmer\book_appointment_screen.dart:268:50 - undefined_named_parameter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\farmer\book_appointment_screen.dart:299:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\farmer\book_appointment_screen.dart:301:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\farmer\book_appointment_screen.dart:594:45 - deprecated_member_use
+  error - Classes can only extend other classes - lib_old\screens\farmer\farmer_home_screen.dart:1:29 - extends_non_class
+  error - No associated named super constructor parameter - lib_old\screens\farmer\farmer_home_screen.dart:2:30 - super_formal_parameter_without_associated_named
+  error - Undefined class 'Widget' - lib_old\screens\farmer\farmer_home_screen.dart:5:3 - undefined_class
+warning - The method doesn't override an inherited method - lib_old\screens\farmer\farmer_home_screen.dart:5:10 - override_on_non_overriding_member
+  error - Undefined class 'BuildContext' - lib_old\screens\farmer\farmer_home_screen.dart:5:16 - undefined_class
+  error - The method 'Card' isn't defined for the type 'SupportQrCard' - lib_old\screens\farmer\farmer_home_screen.dart:6:12 - undefined_method
+  error - Undefined name 'EdgeInsets' - lib_old\screens\farmer\farmer_home_screen.dart:7:21 - undefined_identifier
+  error - The method 'RoundedRectangleBorder' isn't defined for the type 'SupportQrCard' - lib_old\screens\farmer\farmer_home_screen.dart:8:14 - undefined_method
+  error - Undefined name 'BorderRadius' - lib_old\screens\farmer\farmer_home_screen.dart:8:51 - undefined_identifier
+  error - The method 'Padding' isn't defined for the type 'SupportQrCard' - lib_old\screens\farmer\farmer_home_screen.dart:10:14 - undefined_method
+  error - Undefined name 'EdgeInsets' - lib_old\screens\farmer\farmer_home_screen.dart:11:24 - undefined_identifier
+  error - The method 'Column' isn't defined for the type 'SupportQrCard' - lib_old\screens\farmer\farmer_home_screen.dart:12:16 - undefined_method
+  error - The name 'Text' isn't a class - lib_old\screens\farmer\farmer_home_screen.dart:14:19 - creation_with_non_type
+  error - The method 'TextStyle' isn't defined for the type 'SupportQrCard' - lib_old\screens\farmer\farmer_home_screen.dart:16:22 - undefined_method
+  error - Undefined name 'FontWeight' - lib_old\screens\farmer\farmer_home_screen.dart:16:44 - undefined_identifier
+  error - The name 'SizedBox' isn't a class - lib_old\screens\farmer\farmer_home_screen.dart:18:19 - creation_with_non_type
+  error - The method 'Container' isn't defined for the type 'SupportQrCard' - lib_old\screens\farmer\farmer_home_screen.dart:20:13 - undefined_method
+  error - Undefined name 'EdgeInsets' - lib_old\screens\farmer\farmer_home_screen.dart:21:30 - undefined_identifier
+  error - The method 'BoxDecoration' isn't defined for the type 'SupportQrCard' - lib_old\screens\farmer\farmer_home_screen.dart:22:27 - undefined_method
+  error - Undefined name 'Border' - lib_old\screens\farmer\farmer_home_screen.dart:23:25 - undefined_identifier
+  error - Undefined name 'Colors' - lib_old\screens\farmer\farmer_home_screen.dart:23:43 - undefined_identifier
+  error - Undefined name 'BorderRadius' - lib_old\screens\farmer\farmer_home_screen.dart:24:31 - undefined_identifier
+  error - The name 'Icon' isn't a class - lib_old\screens\farmer\farmer_home_screen.dart:26:28 - creation_with_non_type
+  error - Undefined name 'Icons' - lib_old\screens\farmer\farmer_home_screen.dart:27:17 - undefined_identifier
+  error - Undefined name 'Colors' - lib_old\screens\farmer\farmer_home_screen.dart:29:24 - undefined_identifier
+  error - The name 'SizedBox' isn't a class - lib_old\screens\farmer\farmer_home_screen.dart:32:19 - creation_with_non_type
+  error - The name 'Text' isn't a class - lib_old\screens\farmer\farmer_home_screen.dart:33:19 - creation_with_non_type
+  error - The name 'Text' isn't a class - lib_old\screens\farmer\farmer_home_screen.dart:34:19 - creation_with_non_type
+  error - The method 'TextStyle' isn't defined for the type 'SupportQrCard' - lib_old\screens\farmer\farmer_home_screen.dart:36:22 - undefined_method
+  error - Undefined name 'FontWeight' - lib_old\screens\farmer\farmer_home_screen.dart:38:29 - undefined_identifier
+  error - Undefined name 'AppTheme' - lib_old\screens\farmer\farmer_home_screen.dart:39:24 - undefined_identifier
+warning - The value of the local variable 'ext' isn't used - lib_old\screens\farmer\tabs\appointments_tab.dart:165:13 - unused_local_variable
+   info - Unnecessary use of multiple underscores - lib_old\screens\farmer\tabs\appointments_tab.dart:513:35 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib_old\screens\farmer\tabs\appointments_tab.dart:513:39 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib_old\screens\farmer\tabs\appointments_tab.dart:627:39 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib_old\screens\farmer\tabs\appointments_tab.dart:627:43 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib_old\screens\farmer\tabs\appointments_tab.dart:647:35 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib_old\screens\farmer\tabs\appointments_tab.dart:647:39 - unnecessary_underscores
+  error - Expected a method, getter, setter or operator declaration - lib_old\screens\farmer\tabs\appointments_tab.dart:997:1 - expected_executable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\farmer\tabs\appointments_tab.dart:1016:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\farmer\tabs\appointments_tab.dart:1018:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\farmer\tabs\dashboard_tab.dart:178:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\farmer\tabs\dashboard_tab.dart:180:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\farmer\tabs\dashboard_tab.dart:186:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\farmer\tabs\products_tab.dart:17:37 - deprecated_member_use
+warning - The value of the field '_isSaving' isn't used - lib_old\screens\farmer\tabs\profile_tab.dart:26:8 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\farmer\tabs\profile_tab.dart:154:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\farmer\tabs\profile_tab.dart:167:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\screens\farmer\tabs\profile_tab.dart:277:43 - deprecated_member_use
+  error - The name 'FarmerHomeScreen' isn't a class - lib_old\services\auth_gate.dart:113:22 - creation_with_non_type
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:40:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:43:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:46:27 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:83:21 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:91:21 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:99:21 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:119:19 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:138:19 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:182:17 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:192:17 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:219:17 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:239:19 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:281:17 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:307:17 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib_old\services\in_app_notification_service.dart:332:17 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\services\in_app_notification_service.dart:467:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\services\in_app_notification_service.dart:472:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\services\in_app_notification_service.dart:485:45 - deprecated_member_use
+warning - Unused import: 'package:firebase_auth/firebase_auth.dart' - lib_old\services\onesignal_service.dart:5:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\widgets\voice_player_widget.dart:83:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib_old\widgets\voice_player_widget.dart:85:52 - deprecated_member_use
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - updated\lib\core\theme\app_theme.dart:51:7 - deprecated_member_use
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - updated\lib\core\theme\app_theme.dart:110:16 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\core\theme\app_theme.dart:148:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\core\theme\app_theme.dart:150:64 - deprecated_member_use
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - updated\lib\core\theme\app_theme.dart:179:11 - use_null_aware_elements
+  error - Target of URI doesn't exist: 'firebase_options.dart' - updated\lib\main.dart:5:8 - uri_does_not_exist
+  error - Undefined name 'DefaultFirebaseOptions' - updated\lib\main.dart:18:41 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\admin\admin_home_screen.dart:360:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\admin\admin_home_screen.dart:362:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\admin\admin_home_screen.dart:368:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\admin\admin_home_screen.dart:399:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\admin\admin_home_screen.dart:401:41 - deprecated_member_use
+warning - Unused import: '../../../../lib_old/services/auth_service.dart' - updated\lib\screens\auth\complete_profile_screen.dart:7:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\auth\login_screen.dart:111:43 - deprecated_member_use
+warning - Unused import: 'package:cloud_firestore/cloud_firestore.dart' - updated\lib\screens\auth\register_screen.dart:3:8 - unused_import
+  error - The named parameter 'address' is required, but there's no corresponding argument - updated\lib\screens\auth\register_screen.dart:53:27 - missing_required_argument
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\auth\register_screen.dart:117:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\customer\customer_home_screen.dart:208:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\customer\customer_home_screen.dart:210:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\customer\customer_home_screen.dart:239:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\doctor\doctor_home_screen.dart:213:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\doctor\doctor_home_screen.dart:215:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\doctor\doctor_home_screen.dart:220:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\farmer\book_appointment_screen.dart:138:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\farmer\book_appointment_screen.dart:140:62 - deprecated_member_use
+warning - Unused import: '../../../../lib_old/core/theme/app_theme.dart' - updated\lib\screens\farmer\farmer_home_screen.dart:4:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\farmer\tabs\dashboard_tab.dart:178:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\farmer\tabs\dashboard_tab.dart:180:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\farmer\tabs\dashboard_tab.dart:186:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\farmer\tabs\products_tab.dart:17:37 - deprecated_member_use
+warning - The value of the field '_isSaving' isn't used - updated\lib\screens\farmer\tabs\profile_tab.dart:22:8 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\farmer\tabs\profile_tab.dart:89:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - updated\lib\screens\farmer\tabs\profile_tab.dart:114:43 - deprecated_member_use
+  error - The name 'FarmerHomeScreen' isn't a class - updated\lib\services\auth_gate.dart:53:30 - creation_with_non_type
+
+flutter : 347 issues 
+found. (ran in 2.6s)
+At line:1 char:1
++ flutter analyze 2>&1 | 
+Out-File -Encoding utf8 
+d:\Flutter\live\final\ ...
++ ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (3  
+  47 issues found. (ran   
+  in 2.6s):String) [],    
+ RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 

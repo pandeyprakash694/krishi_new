@@ -1,0 +1,63 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return signedIn() &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    match /users/{userId} {
+      allow read: if true;
+      allow create: if signedIn();
+      allow update: if signedIn() && (request.auth.uid == userId || isAdmin());
+      allow delete: if isAdmin();
+    }
+
+    match /appointments/{appointmentId} {
+      allow read, write: if signedIn();
+      match /messages/{messageId} {
+        allow read, write: if signedIn();
+      }
+    }
+
+    match /products/{docId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /ads/{docId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /news_videos/{docId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /app_config/{configId} {
+      allow read: if configId == 'force_update' || signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /push_queue/{docId} {
+      allow create: if signedIn();
+      allow read, update, delete: if isAdmin();
+    }
+
+    match /doctor_invitations/{docId} {
+      allow read, update: if signedIn();
+      allow create, delete: if isAdmin();
+    }
+
+    match /used_receipts/{docId} {
+      allow create: if signedIn();
+      allow read: if signedIn();
+    }
+  }
+}
